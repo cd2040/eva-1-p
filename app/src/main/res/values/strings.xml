@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">eva</string>
+    <string name="desc_logo_restaurant">Logo Restaurant</string>
+    <string name="desc_pastel_choclo">Pastel de Choclo</string>
+    <string name="desc_cazuela">Cazuela</string>
+    <string name="plato_pastel_choclo">Pastel de Choclo</string>
+    <string name="plato_cazuela">Cazuela</string>
+    <string name="etiqueta_cantidad">Cant.</string>
+    <string name="hint_cantidad_cero">0</string>
+    <string name="monto_cero">$0</string>
+    <string name="etiqueta_comida">Comida</string>
+    <string name="etiqueta_propina">Propina</string>
+    <string name="etiqueta_total">TOTAL</string>
+    <string name="logo_restaurant">Logo Restaurant</string>
+    <string name="pastel_de_choclo">Pastel de Choclo</string>
+    <string name="cant">Cant.</string>
+    <string name="cazuela">Cazuela</string>
+    <string name="_0">0</string>
+    <string name="comida">Comida</string>
+    <string name="total">TOTAL</string>
+    <string name="propina">Propina</string>
+</resources>
